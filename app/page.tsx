@@ -12,14 +12,22 @@ export default function HomePage() {
   return (
     <div className="mx-auto flex min-h-dvh max-w-3xl flex-col justify-between px-6 py-10 sm:px-10 sm:py-14">
       {/* Top Bar */}
-      <header className="flex items-center justify-between border-b border-zinc-800/80 pb-6">
+      <header className="flex flex-wrap items-center justify-between gap-4 border-b border-zinc-800/80 pb-6">
         <span className="font-mono text-xs tracking-[0.2em] text-zinc-200">
           Sadakkathullah Insaf Idris
         </span>
-        <div className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/70 px-3 py-1 font-mono text-[11px] tracking-wider text-zinc-300">
-          <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-          <span>est. 18 November</span>
-        </div>
+        <nav className="flex items-center gap-3">
+          <Link
+            href="/project-2030"
+            className="rounded-full border border-zinc-700/80 bg-zinc-900/70 px-3 py-1 font-mono text-[11px] tracking-wider text-zinc-200 transition-colors hover:border-zinc-500 hover:bg-zinc-800 hover:text-zinc-50"
+          >
+            Project 2030
+          </Link>
+          <div className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/70 px-3 py-1 font-mono text-[11px] tracking-wider text-zinc-300">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+            <span>est. 18 November</span>
+          </div>
+        </nav>
       </header>
 
       {/* Core Thesis */}
